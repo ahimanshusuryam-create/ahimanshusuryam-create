@@ -6,7 +6,6 @@
 - AI/ML Enthusiast
 - Java and Python Programmer
 
-## 🛠️ Tech Stack
 
 ## 🛠️ Tech Stack
 
@@ -64,5 +63,75 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+## 🚀 Featured Projects
+
+### 🏥 Medibook
+Advanced Doctor Appointment & Clinic Management System.
+
+- Role-based dashboards
+- Concurrent booking management
+- PostgreSQL transactions and row-level locking
+- JWT authentication and Razorpay integration
+
+**Tech Stack:** React, Node.js, Express, PostgreSQL
+
+### 🤖 Campus Flow
+AI-powered student reminder and workflow automation system.
+
+- LLM-generated personalized reminders
+- WhatsApp and email notifications
+- Google Calendar integration
+- n8n workflow automation
+
+**Tech Stack:** React, Node.js, n8n, Groq API
+
+### 📍 Smart Attendance System
+Real-time attendance management and anti-proxy verification.
+
+- Dynamic QR authentication
+- GPS-based geofencing
+- Role-based access control
+- Attendance analytics and Excel reports
+
+**Tech Stack:** React, Node.js, Express, MongoDB
+
+---
+
+## 🏆 Achievements
+
+- Winner — Code Rush 24-hour Hackathon, 2026
+- Winner — Nexgen Convergence Hackathon, 2026
+- Winner — FSD Hackathon, 2025
+- Smart India Hackathon — College-level selection, 2024
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahimanshusuryam-create&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahimanshusuryam-create&layout=compact&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahimanshusuryam-create&theme=tokyonight" />
+</p>
+
+---
+
+## 💻 LeetCode Statistics
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/AhimanshuS04?theme=dark&font=Ubuntu" />
+</p>
+
+---
+
+<p align="center">
+Building software. Learning continuously. Solving real-world problems.
+</p>
 ---
 
